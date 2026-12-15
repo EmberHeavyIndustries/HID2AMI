@@ -300,9 +300,9 @@ Thanks !
   
 |      Baseline        		| Current ver.  |                Features              |
 | -------------------- 		| ------------- | -------------------------------------|
-| HID2AMI BOOTLOADER   		|    v1.4.0     |   Enables DFU upgrade of APP         |
-| HID2AMI OEM BOOTLOADER   	|    v1.4.0     |   Enables DFU upgrade of APP         |
-| HID2AMI APP          		|    v4.0.3   	|   see release notes below            |
+| HID2AMI BOOTLOADER   		|    v2.0.0     |   Enables DFU upgrade of APP         |
+| HID2AMI OEM BOOTLOADER   	|    v2.0.0     |   Enables DFU upgrade of APP         |
+| HID2AMI APP          		|    v4.0.4   	|   see release notes below            |
 
 
 Features of fw v4.04
