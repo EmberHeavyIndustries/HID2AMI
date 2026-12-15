@@ -292,6 +292,8 @@ Thanks !
 | HID2AMI LITE   |    v1.0.0     |   direct output to Amiga port lines   |
 | HID2AMI DeLuxe |    v1.1.0     |   output lines driven by mosfet       |
 | HID2AMI DeLuxe |    v2.0.0     |   compact size, reduced mosfets       |
+| HID2AMI DeLuxe |    v3.0.0     |   most compact size, live persnlity   |
+
   
  
 
